@@ -5,4 +5,5 @@ Seja bem-vindo ao Wiki do Bispix. O Bispix é um sistema de [[recuperação da i
 # Primeiros passos
 
 - [[Instalando o Bispix localmente]];
-- [[Documentação]].
+- [[Documentação]];
+- [[Perguntas Frequentes]].
