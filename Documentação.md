@@ -1,3 +1,3 @@
 # Classes
 
-- [[Colecao]]]
+- [[Colecao]]
