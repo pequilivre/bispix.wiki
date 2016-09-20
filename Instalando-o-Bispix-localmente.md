@@ -1,5 +1,5 @@
 1. Instale o [Git](http://git-scm.com/downloads);
-   - [Vídeo tutorial](https://www.youtube.com/embed/WVLhm1AMeYE) sobre Git.
+   - [Vídeo tutorial](https://www.youtube.com/watch?v=WVLhm1AMeYE) sobre Git.
 
 2. Instale o Apache, PHP e MySQL;
    - Sugerimos o [XAMPP](https://www.apachefriends.org/pt_br/download.html) pela sua facilidade de instalação;
