@@ -17,10 +17,23 @@
 5. Instale os pacotes via Composer;
    - É necessário que haja conexão com a internet para a realização deste passo;   
    - No diretório do Bispix, execute no Git Bash: ```composer install```;
-   - Normalmente, demora alguns minutos para esta etapa ser realizada... é normal.   
+   - Normalmente, demora alguns minutos para esta etapa ser realizada... é normal. 
 
 6. Rode o servidor Apache e inicie o MySQL;
    - No XAMPP, basta você abrir o painel de controle e clicar em ```Start``` para Apache e também para MySQL.
 
-7. Acesse a página principal do Bispix.
+7. Crie um esquema no banco MySQL;
+   - No diretório do Bispix, há um arquivo ``.env`` com os valores-padrão para o banco de dados, que deve ser:
+      - ``DB_DATABASE=bispix`` (nome do esquema no banco)
+      - ``DB_USERNAME=root`` (nome do usuário do banco)
+      - ``DB_PASSWORD=`` (senha do usuário do banco - neste caso, senha vazia)
+   - Crie o esquema ``bispix`` e verifique o nome de usuário e senha de acesso ao banco;
+   - Se preferir, adapte estes valores no arquivo ``.env`` e no seu banco de dados.
+
+8. Instale as migrações no banco;
+   - No diretório do Bispix, execute no Git Bash: ```php artisan migrate```;
+
+9. Acesse a página principal do Bispix.
    - No XAMPP, vá no seu navegador preferido e digite ``localhost/bispix/public``.
+
+Pronto! Seu Bispix dever está executando normalmente.
