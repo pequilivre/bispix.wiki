@@ -36,4 +36,4 @@
 9. Acesse a página principal do Bispix.
    - No XAMPP, vá no seu navegador preferido e digite ``localhost/bispix/public``.
 
-Pronto! Seu Bispix dever está executando normalmente.
+Pronto! Seu Bispix deve estar executando normalmente.
