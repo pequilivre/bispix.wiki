@@ -30,8 +30,10 @@
    - Crie o esquema ``bispix`` e verifique o nome de usuário e senha de acesso ao banco;
    - Se preferir, adapte estes valores no arquivo ``.env`` e no seu banco de dados.
 
-8. Instale as migrações no banco;
-   - No diretório do Bispix, execute no Git Bash: ```php artisan migrate```;
+8. Instale as migrações e popule o banco;
+   - No diretório do Bispix, execute no Git Bash: 
+      - ```php artisan migrate``` e
+      - ```php artisan db:seed```.
 
 9. Acesse a página principal do Bispix.
    - No XAMPP, vá no seu navegador preferido e digite ``localhost/bispix/public``.
